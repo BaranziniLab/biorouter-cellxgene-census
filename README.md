@@ -4,7 +4,7 @@ A Biorouter extension for CELLxGENE Census.
 
 Query the CELLxGENE Census of single-cell data with the cellxgene-census library: releases, datasets, cell counts, cell metadata and per-group gene expression summaries with size caps, plus the CELLxGENE Discover curation API. Replaces Single Cell Omics. No key needed.
 
-Current version: **0.2.1**
+Current version: **0.2.2**
 
 The CELLxGENE Census is a TileDB-SOMA store, not a REST API, so the 0.1.0 adapter could reach only the curation API. This release adds typed Census tools on `cellxgene-census` 1.18.0 (MIT): `cellxgene_census_versions`, `cellxgene_summary_counts`, `cellxgene_datasets`, `cellxgene_cell_counts`, `cellxgene_cell_metadata` and `cellxgene_expression_summary`, every one bounded by a row or cell cap. It replaces Single Cell Omics. The Census library publishes no Windows build; there the curation API tools still work.
 
